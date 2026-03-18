@@ -72,6 +72,10 @@ public class Cart {
         return items.isEmpty();
     }
 
+    public Currency currency() {
+        return currency;
+    }
+
     // Operations
     public void addItem(ProductId productId, String productName,
             Price unitPrice, Quantity quantity) {
