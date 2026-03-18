@@ -3,11 +3,11 @@ package io.kite.ecommerce.cart.app.usecase;
 import io.kite.ecommerce.cart.app.command.AddItemToCartCommand;
 import io.kite.ecommerce.cart.domain.model.Cart;
 import io.kite.ecommerce.cart.domain.model.vo.CartId;
-import io.kite.ecommerce.cart.domain.model.vo.Price;
-import io.kite.ecommerce.cart.domain.model.vo.ProductId;
-import io.kite.ecommerce.cart.domain.model.vo.Quantity;
+import io.kite.ecommerce.shared.domain.vo.Price;
+import io.kite.ecommerce.shared.domain.vo.ProductId;
+import io.kite.ecommerce.shared.domain.vo.Quantity;
 import io.kite.ecommerce.cart.domain.port.CartRepository;
-import io.kite.ecommerce.shared.domain.Money;
+import io.kite.ecommerce.shared.domain.vo.Money;
 
 import java.util.Currency;
 

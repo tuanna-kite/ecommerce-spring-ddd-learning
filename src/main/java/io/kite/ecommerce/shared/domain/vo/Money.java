@@ -1,4 +1,4 @@
-package io.kite.ecommerce.shared.domain;
+package io.kite.ecommerce.shared.domain.vo;
 
 import org.jspecify.annotations.NonNull;
 

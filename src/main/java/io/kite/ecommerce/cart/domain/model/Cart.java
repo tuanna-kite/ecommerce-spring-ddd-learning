@@ -1,7 +1,7 @@
 package io.kite.ecommerce.cart.domain.model;
 
 import io.kite.ecommerce.cart.domain.model.vo.*;
-import io.kite.ecommerce.shared.domain.Money;
+import io.kite.ecommerce.shared.domain.vo.*;
 
 import java.util.*;
 import java.util.List;
@@ -12,7 +12,6 @@ public class Cart {
     private final CustomerId customerId;
     private final Currency currency;
     private final Map<ProductId, CartItem> items;
-    private CouponCode appliedCoupon;
     private CartStatus status;
 
     public Cart(CustomerId customerId, Currency currency) {
@@ -58,9 +57,6 @@ public class Cart {
         return items.values().stream().toList();
     }
 
-    public Optional<CouponCode> appliedCoupon() {
-        return Optional.ofNullable(appliedCoupon);
-    }
 
     public Money subtotal() {
         return items.values().stream()
@@ -106,16 +102,6 @@ public class Cart {
         ensureActive();
         if (empty()) throw new IllegalStateException("Cannot checkout an empty cart");
         status = CartStatus.CHECKED_OUT;
-    }
-
-    public void applyCoupon(CouponCode couponCode) {
-        ensureActive();
-        this.appliedCoupon = couponCode;
-    }
-
-    public void removeCoupon() {
-        ensureActive();
-        this.appliedCoupon = null;
     }
 
     // Validate

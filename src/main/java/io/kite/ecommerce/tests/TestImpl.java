@@ -1,6 +1,6 @@
 package io.kite.ecommerce.tests;
 
-import io.kite.ecommerce.shared.domain.Money;
+import io.kite.ecommerce.shared.domain.vo.Money;
 
 import java.math.BigDecimal;
 import java.util.Currency;

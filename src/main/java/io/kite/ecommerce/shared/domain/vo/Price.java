@@ -1,6 +1,4 @@
-package io.kite.ecommerce.cart.domain.model.vo;
-
-import io.kite.ecommerce.shared.domain.Money;
+package io.kite.ecommerce.shared.domain.vo;
 
 import java.math.BigDecimal;
 import java.util.Currency;

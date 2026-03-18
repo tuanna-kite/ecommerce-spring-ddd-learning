@@ -1,9 +1,9 @@
 package io.kite.ecommerce.cart.domain.model;
 
-import io.kite.ecommerce.cart.domain.model.vo.Price;
-import io.kite.ecommerce.cart.domain.model.vo.ProductId;
-import io.kite.ecommerce.cart.domain.model.vo.Quantity;
-import io.kite.ecommerce.shared.domain.Money;
+import io.kite.ecommerce.shared.domain.vo.Price;
+import io.kite.ecommerce.shared.domain.vo.ProductId;
+import io.kite.ecommerce.shared.domain.vo.Quantity;
+import io.kite.ecommerce.shared.domain.vo.Money;
 
 public class CartItem {
 
@@ -39,6 +39,10 @@ public class CartItem {
 
     public Quantity quantity() {
         return quantity;
+    }
+
+    public Price unitPrice() {
+        return unitPrice;
     }
 
     public Money lineTotal() {

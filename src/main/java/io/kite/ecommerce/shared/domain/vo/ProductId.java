@@ -1,4 +1,4 @@
-package io.kite.ecommerce.cart.domain.model.vo;
+package io.kite.ecommerce.shared.domain.vo;
 
 public record ProductId(String value) {
     public ProductId {
